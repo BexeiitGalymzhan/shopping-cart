@@ -1,0 +1,28 @@
+.main {
+  background-image: url("../../assets/2148081027.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  flex: 1;
+}
+
+.contentBox {
+  width: 40vw;
+  background-color: tan;
+  padding: 2rem;
+  font-size: 1.2rem;
+  position: relative;
+  left: 100px;
+  top: 130px;
+}
+
+.contentBox h1 {
+  font-size: 4em;
+  margin-bottom: 1rem;
+}
+
+.contentBox button {
+  font-size: 1.2rem;
+  padding: 1rem 1.5rem;
+  margin-top: 2.2rem;
+}

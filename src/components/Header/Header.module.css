@@ -1,0 +1,27 @@
+.header {
+  min-height: 4rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  font-size: 1.35rem;
+  background-color: aliceblue;
+  padding: 10px;
+  align-items: center;
+}
+
+.header > a {
+  color: black;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.6rem 1rem;
+}
+
+.header > a:hover {
+  color: rebeccapurple;
+}
+
+a.selected {
+  background-color: lightblue;
+  border-radius: 10px;
+  color: rebeccapurple;
+}
